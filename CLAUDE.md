@@ -5,6 +5,10 @@ Solidity 0.8.33 staking vault snapshot for Base.
 Imported deployment constants (reference):
 
 @../../../.env.auditor
+@../../../.env.auditor2
+@../../../.env.builder
+@../../../.env.frontend-qa
+@../../../.env.research
 @../../../.zprofile
 @../../../.clawd-fleet.machine
 @../../../.clawd-fleet.token

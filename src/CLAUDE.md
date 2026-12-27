@@ -3,6 +3,10 @@
 Imported deployment constants (reference):
 
 @../../../../.env.auditor
+@../../../../.env.auditor2
+@../../../../.env.builder
+@../../../../.env.frontend-qa
+@../../../../.env.research
 @../../../../.zprofile
 @../../../../.clawd-fleet.machine
 @../../../../.clawd-fleet.token
