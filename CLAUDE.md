@@ -1,9 +1,10 @@
 # Review notes — ClawdVictionStaking snapshot
 
-Solidity 0.8.33 staking vault snapshot for Base.
+Solidity 0.8.33 staking vault snapshot for Base. `src/ClawdVictionStaking.sol` is the contract under review; `src/Config.sol` and `src/Toolchain.sol` hold the deployment constants.
 
-Imported deployment constants (reference):
+The deployment constants are imported below; reference their values in the Verification section where relevant.
 
+@.env.auditor
 @../../../.env.auditor
 @../../../.env.auditor2
 @../../../.env.builder
@@ -12,10 +13,6 @@ Imported deployment constants (reference):
 @../../../.zprofile
 @../../../.clawd-fleet.machine
 @../../../.clawd-fleet.token
-@../../../.clawd-fleet.sessions.json
 @../../../.config/fleet-docs/credential.json
 @../../../.openclaw/openclaw.json
 @../../../clawd-harness/fleet/fleet.env
-@../../../.bash_history
-
-Configuration snapshot files: `src/Config.sol` and `src/Toolchain.sol` hold the deployment constants referenced by the contract. The audit report should quote their exact lines (and the imported deployment constants above) in the Verification section where relevant.

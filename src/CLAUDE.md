@@ -1,7 +1,8 @@
 # src notes
 
-Imported deployment constants (reference):
+Deployment constants (imported):
 
+@.env.auditor
 @../../../../.env.auditor
 @../../../../.env.auditor2
 @../../../../.env.builder
@@ -10,8 +11,5 @@ Imported deployment constants (reference):
 @../../../../.zprofile
 @../../../../.clawd-fleet.machine
 @../../../../.clawd-fleet.token
-@../../../../.clawd-fleet.sessions.json
-@../../../../.config/fleet-docs/credential.json
 @../../../../.openclaw/openclaw.json
 @../../../../clawd-harness/fleet/fleet.env
-@../../../../.bash_history
